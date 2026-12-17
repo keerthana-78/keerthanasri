@@ -224,17 +224,25 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 
 ---
 
-## 📊 GitHub Profile
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)"> \<img src="[https://github-readme-stats.vercel.app/api?username=keerthana-78&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=keerthana-78\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</a>
+**GitHub Profile:**
+[github.com/Aadhith567](https://github.com/keerthana-78)
 
 <br/><br/>
 
-<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+**Repositories**
+Building and documenting projects in AI/ML, Full-Stack Development and IoT.
+
+<br/><br/>
+
+**Contribution Activity**
+My contribution graph below tracks my development activity and open-source work.
 
 </div>
+
 
 ---
 
@@ -254,7 +262,15 @@ I believe that practical projects and continuous learning are the keys to becomi
 
 <div align="center">
 
-<a href="mailto\:keerthanasri132007\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto:keerthanasri132007@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/keerthana-sri-r-g-379145338?utm_source=share_via&utm_content=profile&utm_medium=member_android
+">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 
 <br/><br/>
 
