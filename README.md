@@ -1,22 +1,28 @@
-# <div align="center">Keerthana Sri R G\</div>
-
 <div align="center">
 
-### AI & ML Student | Python Developer | Full-Stack Developer
+# Keerthana Sri R G
 
-**Passionate about building intelligent applications and practical technology solutions using AI, Machine Learning and Software Development.**
+### AI/ML • Full-Stack • IoT • Innovation
+
+**I build practical technology — connecting AI, software, and hardware to solve real-world problems.**
 
 <br/>
 
-<a href="mailto\:keerthanasri132007\@gmail.com">
-<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+<a href="https://www.linkedin.com/in/keerthana-sri-r-g-379145338?utm_source=share_via&utm_content=profile&utm_medium=member_android
+">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
-<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)">
-<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+<a href="mailto:keerthanasri132007@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://github.com/keerthana-78">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
+
 
 <br/>
 
