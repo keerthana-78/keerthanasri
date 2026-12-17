@@ -1,24 +1,24 @@
-# \<div align="center">Keerthana Sri R G\</div>
+# <div align="center">Keerthana Sri R G\</div>
 
-\<div align="center">
+<div align="center">
 
 ### AI & ML Student | Python Developer | Full-Stack Developer
 
 **Passionate about building intelligent applications and practical technology solutions using AI, Machine Learning and Software Development.**
 
-\<br/>
+<br/>
 
-\<a href="mailto\:keerthanasri132007\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\&nbsp;
-\<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="mailto\:keerthanasri132007\@gmail.com">
+<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+</a>
+&nbsp;
+<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)">
+<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+</a>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
 ---
 
@@ -43,21 +43,21 @@ My interests include:
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp](https://skillicons.dev/icons?i=python,java,c,cpp)"/>
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=python,java,c,cpp](https://skillicons.dev/icons?i=python,java,c,cpp)"/>
+</p>
 
 ### Web Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,php](https://skillicons.dev/icons?i=html,css,js,php)"/>
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=html,css,js,php](https://skillicons.dev/icons?i=html,css,js,php)"/>
+</p>
 
 ### Database
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+</p>
 
 ### AI / ML
 
@@ -65,17 +65,17 @@ My interests include:
 
 ### Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=vscode,github,git,googlecolab](https://skillicons.dev/icons?i=vscode,github,git,googlecolab)"/>
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=vscode,github,git,googlecolab](https://skillicons.dev/icons?i=vscode,github,git,googlecolab)"/>
+</p>
 
 ---
 
 ## 💻 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 01 — Spam & Ham Message Classification
 
@@ -88,8 +88,8 @@ A Machine Learning project that classifies SMS messages into Spam and Ham catego
 
 `Python` `Machine Learning` `NLP` `Scikit-learn`
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 02 — AI-Powered Text & Voice Chatbot
 
@@ -102,11 +102,11 @@ An intelligent chatbot that supports both text-based and voice-based interaction
 
 `Python` `Flask` `Gemini API` `AI` `Voice Processing`
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 03 — College Management System
 
@@ -118,8 +118,8 @@ A web-based college management application with separate portals for students an
 
 `HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 04 — Sign Language Detection
 
@@ -131,11 +131,11 @@ A Computer Vision project designed to recognize and detect sign language gesture
 
 `Python` `Computer Vision` `Machine Learning`
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 05 — Face Detection
 
@@ -148,8 +148,8 @@ A Computer Vision application that detects human faces from visual input using i
 
 `Python` `Computer Vision` `Image Processing`
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### More Projects Coming Soon
 
@@ -159,9 +159,9 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 
 `Innovation` `Problem Solving` `Technology`
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -185,7 +185,7 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 
 ## 📚 Currently Learning
 
-\<div align="center">
+<div align="center">
 
 `Artificial Intelligence`
 
@@ -199,7 +199,7 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 
 `Computer Vision`
 
-\</div>
+</div>
 
 ---
 
@@ -215,37 +215,37 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 
 ## 📊 GitHub Profile
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)"> \<img src="[https://github-readme-stats.vercel.app/api?username=keerthana-78&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=keerthana-78\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</a>
+<a href="[https://github.com/keerthana-78](https://github.com/keerthana-78)"> \<img src="[https://github-readme-stats.vercel.app/api?username=keerthana-78&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=keerthana-78\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=keerthana-78\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\</div>
+</div>
 
 ---
 
 ## 💡 My Approach
 
-\<div align="center">
+<div align="center">
 
 ### Think → Learn → Build → Test → Improve
 
 I believe that practical projects and continuous learning are the keys to becoming a better developer.
 
-\</div>
+</div>
 
 ---
 
 ## 📬 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:keerthanasri132007\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto\:keerthanasri132007\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Email:** [keerthanasri132007@gmail.com](mailto\:keerthanasri132007@gmail.com)
 
@@ -253,8 +253,8 @@ I believe that practical projects and continuous learning are the keys to becomi
 
 **Location:** Coimbatore, Tamil Nadu, India
 
-\<br/>
+<br/>
 
 ### Building. Learning. Innovating. 🚀
 
-\</div>
+</div>
