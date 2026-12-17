@@ -229,7 +229,7 @@ Continuously exploring and developing new applications in Artificial Intelligenc
 <div align="center">
 
 **GitHub Profile:**
-[github.com/Aadhith567](https://github.com/keerthana-78)
+[github.com/keerthana-78](https://github.com/keerthana-78)
 
 <br/><br/>
 
