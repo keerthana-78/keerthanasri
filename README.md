@@ -45,37 +45,42 @@ My interests include:
 
 ---
 
-## 🚀 Tech Stack
+# Tech Stack
 
-### Programming Languages
+### Programming
 
 <p>
-<img src="[https://skillicons.dev/icons?i=python,java,c,cpp](https://skillicons.dev/icons?i=python,java,c,cpp)"/>
+<img src="https://skillicons.dev/icons?i=python,java,c" />
 </p>
 
-### Web Development
+### Development
 
 <p>
-<img src="[https://skillicons.dev/icons?i=html,css,js,php](https://skillicons.dev/icons?i=html,css,js,php)"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,fastapi" />
 </p>
 
 ### Database
 
 <p>
-<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
 </p>
 
 ### AI / ML
 
-`Machine Learning` • `Deep Learning` • `Natural Language Processing` • `Computer Vision`
+`Artificial Intelligence` • `Machine Learning` • `Computer Vision` • `NLP`
 
-### Tools & Platforms
+### IoT
+
+`IoT Systems` • `Arduino` • `Sensors`
+
+### Tools
 
 <p>
-<img src="[https://skillicons.dev/icons?i=vscode,github,git,googlecolab](https://skillicons.dev/icons?i=vscode,github,git,googlecolab)"/>
+<img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 ---
+
 
 ## 💻 Featured Projects
 
